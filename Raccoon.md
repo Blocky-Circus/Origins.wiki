@@ -1,5 +1,4 @@
-# Raccoon
-A large mammal known for their poor eating habits and sneakiness. Raccoons are quick and are able to hide while sneaking.
+Raccoons are a large mammal known for their poor eating habits and sneakiness. Raccoons are quick and are able to hide while sneaking.
 
 ## 🟢 Positives
 - Snatch
