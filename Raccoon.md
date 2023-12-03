@@ -19,6 +19,8 @@ Raccoons are a large mammal known for their poor eating habits and sneakiness. R
   - You are able to mine blocks 50% faster.
 - [Speedy](https://github.com/Blocky-Circus/Origins/blob/main/source/data/common/powers/speed_004.json)
   - 0.04 addition to speed. *Awaiting better documentation*
+- [Nocturnal](https://github.com/apace100/origins-fabric/blob/1.20/src/main/resources/data/origins/powers/cat_vision.json)
+  - You can slightly see in the dark when not in water.
 
 ## 🟡 Neutrals
 - [Small Size](https://github.com/Blocky-Circus/Origins/blob/main/source/data/common/powers/size_08.json)
