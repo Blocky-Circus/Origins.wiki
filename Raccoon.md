@@ -23,7 +23,7 @@ Raccoons are a large mammal known for their poor eating habits and sneakiness. R
   - You can slightly see in the dark when not in water.
 
 ## 🟡 Neutrals
-- [Small Size](https://github.com/Blocky-Circus/Origins/blob/main/source/data/common/powers/size_08.json)
+- [Small Stature](https://github.com/Blocky-Circus/Origins/blob/main/source/data/common/powers/size_08.json)
   - You are 80% of the normal height.
   - Does not affect movement speed, jump height, etc., only physical/hitbox size.
   - *Requires Extra Origins*
