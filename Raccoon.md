@@ -1,5 +1,7 @@
+# Description
 Raccoons are a large mammal known for their poor eating habits and sneakiness. Raccoons are quick and are able to hide while sneaking.
 
+# Powers
 ## 🟢 Positives
 - Snatch
   - When punching a player or mob, there is a 25% chance for them to drop their currently held item.
